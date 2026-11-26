@@ -26,7 +26,7 @@ Exporta cada vista trabajada a PNG en `docs/modelos/imagenes/` y añade aquí su
 
 ### 3.2 Gestión de recetas
 
-Pendiente. Imagen prevista: `clases-dominio-gestion-recetas.png`. Fuente principal: acta §3 y acuerdos del apartado 9.
+![Diagrama de clases dominio gestión de recetas](imagenes/clases-dominio-gestion-recetas.png)
 
 ### 3.3 Foro
 
